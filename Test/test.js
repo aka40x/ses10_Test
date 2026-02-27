@@ -13,21 +13,22 @@ checkData();
 formatDisplay();
 
 function findID(){
-    let id = prompt ("Nhập id sản phẩm muốn tìm")
-    let findObjID = products.filter((s)=>{
-        s.id === id
-    })
+    let findObjID = products.find((s) => {
+        return s.id === "P03";
+    });
+
     if (!findObjID){
-        return alert ("Không tìm thấy sản phẩm")
-    } else{
-        console.log(s.name);
+        console.log("Không tìm thấy sản phẩm");
+    } else {
+        console.log(findObjID);
     }
 }
 
 function checkData(){
-    let result = products.every((s)=>{
-        s == s.price > 0
-    })
+    let result = products.every((s) => {
+        return s.price > 0;
+    });
+
     if(result){
         console.log("Dữ liệu bảng giá hợp lệ");
     }else{
@@ -36,4 +37,5 @@ function checkData(){
 }
 function formatDisplay(){
     
+
 }
